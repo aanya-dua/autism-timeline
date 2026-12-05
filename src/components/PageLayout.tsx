@@ -6,13 +6,13 @@ type Props = {
 
 function PageLayout({ children }: Props) {
     return (
-        <div className="min-h-screen flex flex-col">
+        <div className="h-screen flex flex-col">
             {/* top bars */}
             <div className="h-6 bg-red-400"></div>
             <div className="h-6 bg-orange-300"></div>
 
             {/* main content area */}
-            <main className="flex-1 bg-yellow-100 p-8">
+            <main className="flex-1 min-h-0 bg-yellow-100 p-8">
                 {children}
             </main>
 

@@ -2,17 +2,31 @@ import './App.css'
 import { useState } from 'react'
 import HomePage from './components/HomePage'
 import PageLayout from './components/PageLayout'
+import { YEARS } from './data/Years.ts'
+import ServicesPage from './components/ServicesPage'
+import JobsPage from './components/JobsPage.tsx'
 
 function App() {
   const [page, setPage] = useState<'home' | 'services' | 'jobs' | 'stats'>('home')
+  const [selectedYear, setSelectedYear] = useState(YEARS[0])
 
   return (
     <PageLayout>
-      <h1 className="text-3xl font-bold text-blue-600">Hello</h1>
-      <button onClick={() => setPage('home')}>Services</button>
-      {page === 'home' && <h1>Home</h1>}
-      {page === 'services' && <h1>Services</h1>}
-      {page === 'home' && <HomePage onNext={() => setPage('services')} />}
+      {page === 'home' && <HomePage
+        onNext={() => setPage('services')}
+        selectedYear={selectedYear}
+        setSelectedYear={setSelectedYear}
+      />}
+      {page === 'services' && <ServicesPage
+        onNext={() => setPage('jobs')}
+        onBack={() => setPage('home')}
+        selectedYear={selectedYear}
+      />}
+      {page === 'jobs' && <JobsPage
+        onNext={() => setPage('stats')}
+        onBack={() => setPage('services')}
+        selectedYear={selectedYear}
+      />}
     </PageLayout>
   )
 }
