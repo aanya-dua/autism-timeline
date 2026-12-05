@@ -22,11 +22,33 @@
         color: black;
     }
 
-
 }
 
 @layer components {
     .btn {
         @apply h-8 px-4 bg-green-400 text-black font-body rounded-lg cursor-pointer;
+    }
+}
+
+@theme {
+    --font-display: 'Chewy', cursive;
+    --font-body: 'Roboto', sans-serif;
+
+    --animate-pop: pop 0.4s ease-out;
+
+    @keyframes pop {
+        0% {
+            transform: scale(0.8);
+            opacity: 0;
+        }
+
+        60% {
+            transform: scale(1.1);
+            opacity: 1;
+        }
+
+        100% {
+            transform: scale(1);
+        }
     }
 }

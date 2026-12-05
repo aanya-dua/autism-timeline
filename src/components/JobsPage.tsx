@@ -28,35 +28,39 @@ function JobsPage({ selectedYear, onNext, onBack }: Props) {
         setResult(total / FACTORS.length >= 5 ? 'hired' : 'rejected')
     }
 
+    function handleNextJob() {
+        setJobIndex((jobIndex + 1) % JOBS.length)
+        setResult('undecided')
+    }
+
     return (
         <div className="h-full flex flex-col gap-4">
+            <h1 className="mb-3">Job Applications</h1>
             <div className="flex-1 min-h-0 flex gap-4">
-                <div className="flex-1 min-w-0">
-                    <JobScene background={job.background} result={result} />
+                {/* left column: scene + test button */}
+                <div className="flex-1 min-w-0 flex flex-col gap-4">
+                    <div className="flex-1 min-h-0">
+                        <JobScene background={job.background} result={result} />
+                    </div>
                 </div>
+
+                {/* right column: phone */}
                 <PhoneScreen
                     key={jobIndex}
                     job={job}
                     ratings={ratings}
                     onApply={handleApply}
-                    disabled={result !== 'undecided'}
+                    onNextJob={handleNextJob}
+                    decided={result !== 'undecided'}
                 />
             </div>
 
-            {/* temporary test button */}
-            <button
-                className="btn"
-                onClick={() => {
-                    setJobIndex((jobIndex + 1) % JOBS.length)
-                    setResult('undecided')
-                }}
-            >
-                Next job
-            </button>
-
-            <Timeline selectedYear={selectedYear} />
-            <div className="flex justify-between">
+            {/* bottom row: back, timeline, next */}
+            <div className="flex items-center gap-4">
                 <button className="btn" onClick={onBack}>←</button>
+                <div className="flex-1">
+                    <Timeline selectedYear={selectedYear} />
+                </div>
                 <button className="btn" onClick={onNext}>Next →</button>
             </div>
         </div>

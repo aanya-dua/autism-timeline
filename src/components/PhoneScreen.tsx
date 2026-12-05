@@ -5,13 +5,14 @@ type Props = {
     job: Job
     ratings: Ratings
     onApply: () => void
-    disabled: boolean
+    onNextJob: () => void
+    decided: boolean
 }
 
-function PhoneScreen({ job, ratings, onApply, disabled }: Props) {
+function PhoneScreen({ job, ratings, onApply, decided, onNextJob }: Props) {
     const [filled, setFilled] = useState(false)
 
-    //TODO: understand what this does
+    //
     useEffect(() => {
         const timer = setTimeout(() => setFilled(true), 100)
         return () => clearTimeout(timer)
@@ -41,8 +42,12 @@ function PhoneScreen({ job, ratings, onApply, disabled }: Props) {
                     </div>
                 ))}
 
-                <button className="btn mt-auto" onClick={onApply} disabled={disabled}>
-                    Apply
+                <button
+                    key={decided ? 'next' : 'apply'}
+                    className="btn mt-auto animate-pop active:scale-95 transition-transform"
+                    onClick={decided ? onNextJob : onApply}
+                >
+                    {decided ? 'Next Job' : 'Apply'}
                 </button>
             </div>
         </div>
