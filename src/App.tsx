@@ -5,6 +5,7 @@ import PageLayout from './components/PageLayout'
 import { YEARS } from './data/Years.ts'
 import ServicesPage from './components/ServicesPage'
 import JobsPage from './components/JobsPage.tsx'
+import StatsPage from './components/StatsPage.tsx'
 
 function App() {
   const [page, setPage] = useState<'home' | 'services' | 'jobs' | 'stats'>('home')
@@ -25,6 +26,11 @@ function App() {
       {page === 'jobs' && <JobsPage
         onNext={() => setPage('stats')}
         onBack={() => setPage('services')}
+        selectedYear={selectedYear}
+      />}
+      {page === 'stats' && <StatsPage
+        onNext={() => setPage('home')}
+        onBack={() => setPage('jobs')}
         selectedYear={selectedYear}
       />}
     </PageLayout>
