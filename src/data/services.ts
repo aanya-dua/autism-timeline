@@ -2,6 +2,19 @@ import pecsImage1994 from '../assets/pecs-image-1994.png'
 import educationForAll1972 from '../assets/education-for-all-1972.png'
 import ivarLovaas from '../assets/ivar-lovaas.png'
 import brianIwata from '../assets/brian-iwata.png'
+import before1975 from '../assets/before-1975.png'
+import publicSchool1972 from '../assets/public-school-1972.png'
+import teacch1972 from '../assets/teacch-1972.png'
+import publicSchool1982 from '../assets/public-school-1982.png'
+import idea1990 from '../assets/idea-1990.png'
+import iepInfographic1994 from '../assets/iep-infographic-1994.png'
+import iepBook2004 from '../assets/iep-book-2004.png'
+import rti from '../assets/rti.png'
+import asan from '../assets/asan.png'
+import projectSearch from '../assets/project-search.png'
+import wioa from '../assets/wioa.png'
+import lisaGoring from '../assets/lisa-goring.png'
+import microsoft from '../assets/microsoft.png'
 
 export type ServiceItem = {
     id: string
@@ -27,6 +40,7 @@ export const SERVICES: Record<number, ServiceSection[]> = {
                     points: [
                         'Prior to and during 1972, no major federal actions were taken to support children with disabilities. Though autism was not a clinically recognized disability, researchers had already identified methods to help autistic individuals. The state of North Carolina added the TEACCH method in special education classrooms in public school.',
                     ],
+                    image: before1975,
                 },
             ],
         },
@@ -39,6 +53,7 @@ export const SERVICES: Record<number, ServiceSection[]> = {
                     points: [
                         'Public schools were legally allowed to and actively turned away children with disabilities. The majority of students with disabilities received no public education.',
                     ],
+                    image: publicSchool1972,
                 },
             ],
         },
@@ -52,6 +67,7 @@ export const SERVICES: Record<number, ServiceSection[]> = {
                     points: [
                         'The TEACCH method was developed as an educational program for young autistic children by Dr. Eric Schopler and Dr. Robert Reichler in the University of North Carolina. Throughout the 1970s, the idea spread and was implemented in North Carolina public schools. Over the years, it gained recognition all over the world and was further researched and developed specifically to target employment for autistic individuals. A major advancement includes the 6 separate modules to work on organization, social, and emotional regulation skills in recent versions of the TEACCH method.',
                     ],
+                    image: teacch1972,
                 },
             ],
         },
@@ -87,6 +103,7 @@ export const SERVICES: Record<number, ServiceSection[]> = {
                     points: [
                         'Public schools still had no required services for autistic students, since autism was still not recognized as a disability category. Autistic students labeled as another disability category sometimes received an IEP. The Education for All Handicapped Children Act legally required public schools to provide FAPE, so autistic students were no longer allowed to be denied education.',
                     ],
+                    image: publicSchool1982,
                 },
             ],
         },
@@ -124,6 +141,7 @@ export const SERVICES: Record<number, ServiceSection[]> = {
                     points: [
                         'The Education for All Handicapped Children Act was renamed to the Individuals with Disabilities Education Act (IDEA). This required IEPs for all children with disabilities by the age of 16 and added autism as a recognized disability category. IDEA required IEPs to include services for an easier transition to the workforce. Previously, autistic students were often disregarded and excluded from support. The inclusion of autism as a disability category gave autistic students access to further resources and support, funded and mandated by the federal government.',
                     ],
+                    image: idea1990,
                 },
             ],
         },
@@ -143,6 +161,7 @@ export const SERVICES: Record<number, ServiceSection[]> = {
                         'To what extent the child will participate in regular classes',
                         'The projected date to start services',
                     ],
+                    image: iepInfographic1994,
                 },
             ],
         },
@@ -187,6 +206,7 @@ export const SERVICES: Record<number, ServiceSection[]> = {
                     points: [
                         'Response to Intervention (RTI) was introduced to identify disabilities including autism earlier before children fell behind. Public schools now require special education teachers with appropriate qualifications. Applied Behavior Analysis (ABA) was now included in provided services reinforcing positive behavior.',
                     ],
+                    image: iepBook2004,
                 },
             ],
         },
@@ -212,6 +232,7 @@ export const SERVICES: Record<number, ServiceSection[]> = {
                     points: [
                         'RTI was used to identify disabilities earlier, giving students support earlier on.',
                     ],
+                    image: rti,
                 },
                 {
                     id: 'transition-planning',
@@ -232,6 +253,7 @@ export const SERVICES: Record<number, ServiceSection[]> = {
                     points: [
                         'Autism Speaks, now a major organization that works on autism advocacy and funding research, was founded in 2005. Autism Self Advocacy Network (ASAN) was founded in 2006, with a goal to increase the voice of autistic people in conversations about autism.',
                     ],
+                    image: asan,
                 },
                 {
                     id: 'project-search',
@@ -239,6 +261,85 @@ export const SERVICES: Record<number, ServiceSection[]> = {
                     points: [
                         'Project SEARCH began in 1996 with a goal to give people with disabilities access to competitive employment opportunities. The project grew to help over 55,000 people get into competitive careers. The organization ran a successful 9 month program to help public school students transition to the workforce.',
                     ],
+                    image: projectSearch,
+                },
+            ],
+        },
+    ],
+    2018: [
+        {
+            id: 'legal',
+            heading: 'Legal Updates',
+            items: [
+                {
+                    id: 'wioa',
+                    title: 'Workforce Innovation and Opportunity Act (WIOA)',
+                    points: [
+                        'The WIOA was signed into law in 2014 to help job seekers gain access to training and education for employment. The act required vocational rehabilitation services that helped autistic students in high schools gain job counseling, work experience, and college prep.',
+                    ],
+                    image: wioa,
+                },
+            ],
+        },
+        {
+            id: 'schools',
+            heading: 'Public Schools',
+            items: [
+                {
+                    id: 'iep-requirements',
+                    title: 'Requirements for IEPs in Public Schools',
+                    points: [
+                        'Current levels of academic ability',
+                        'Measurable annual goals for the child - academic and functional',
+                        "How child's goals will be measured with periodic reports",
+                        'Services being provided to the child',
+                        'To what extent the child will participate in regular classes',
+                        'The projected date to start services',
+                    ],
+                },
+                {
+                    id: 'rti',
+                    title: 'Response to Intervention',
+                    points: [
+                        'RTI was used to identify disabilities earlier, giving students support earlier on.',
+                    ],
+                    image: rti,
+                },
+                {
+                    id: 'transition-planning',
+                    title: 'Transition Planning',
+                    points: [
+                        'Autistic students at the age of 16 had access to services to plan their career and further education after high school.',
+                    ],
+                },
+                {
+                    id: 'vocational-rehabilitation',
+                    title: 'Vocational Rehabilitation (VR)',
+                    points: [
+                        'Schools provided access to real work experience and job counseling through VR and expanded Pre-Employment Transitional Services. This gave autistic individuals a higher chance of going to college and stable employment.',
+                    ],
+                },
+            ],
+        },
+        {
+            id: 'research',
+            heading: 'Outside Research',
+            items: [
+                {
+                    id: 'lisa-goring',
+                    title: "Lisa Goring's Congressional Testimony",
+                    points: [
+                        'In 2016, Lisa Goring from Autism Speaks spoke about the research behind how small businesses were "uniquely fit" to employ autistic individuals. She emphasized that autistic individuals are capable of being employed, but don\'t get the necessary work experience to gain soft skills. Goring highlighted the need to change the narrative from hiring autistic individuals for diversity to using their unique skills to improve businesses.',
+                    ],
+                    image: lisaGoring,
+                },
+                {
+                    id: 'neurodiversity-hiring',
+                    title: 'Neurodiversity Hiring Programs',
+                    points: [
+                        'Major technology companies including Dell and Microsoft introduced programs to hire neurodivergent individuals, showing data that their unique abilities increased company revenue. Individuals on the autism spectrum were increasingly being hired for software engineering, data analysis, and cybersecurity. These companies also made an effort to make the work environment more accessible and inclusive for neurodivergent employees.',
+                    ],
+                    image: microsoft,
                 },
             ],
         },

@@ -14,7 +14,7 @@ function StatsPage({ onNext, onBack, selectedYear, setSelectedYear }: Props) {
         <div className="h-full flex flex-col gap-4">
             <h1 className="mb-3">Statistics</h1>
             <h3 className="mb-3">Real numbers about education for autistic students</h3>
-            <div className="flex-1 min-h-0 grid grid-cols-3 grid-rows-2 gap-4">
+            <div className="flex-1 min-h-0 grid grid-cols-2 grid-rows-2 gap-4">
                 {STATS[selectedYear].map((stat) => (
                     <StatCard key={stat.id} stat={stat} />
                 ))}

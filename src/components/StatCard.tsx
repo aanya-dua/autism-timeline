@@ -13,7 +13,7 @@ function StatCard({ stat }: Props) {
                 {stat.description && <p className="text-sm mt-2">{stat.description}</p>}
             </div>
             {stat.image && (
-                <img src={stat.image} alt={stat.label} className="w-1/2 object-contain" />
+                <img src={stat.image} alt={stat.label} className="w-1/4 object-contain" />
             )}
         </div>
     )
