@@ -8,11 +8,12 @@ type Result = 'undecided' | 'hired' | 'rejected'
 
 type Props = {
     selectedYear: number
+    setSelectedYear: (year: number) => void
     onNext: () => void
     onBack: () => void
 }
 
-function JobsPage({ selectedYear, onNext, onBack }: Props) {
+function JobsPage({ selectedYear, setSelectedYear, onNext, onBack }: Props) {
     const [jobIndex, setJobIndex] = useState(0)
     const [result, setResult] = useState<Result>('undecided')
 
@@ -59,7 +60,7 @@ function JobsPage({ selectedYear, onNext, onBack }: Props) {
             <div className="flex items-center gap-4">
                 <button className="btn" onClick={onBack}>←</button>
                 <div className="flex-1">
-                    <Timeline selectedYear={selectedYear} />
+                    <Timeline selectedYear={selectedYear} onSelect={setSelectedYear} />
                 </div>
                 <button className="btn" onClick={onNext}>Next →</button>
             </div>

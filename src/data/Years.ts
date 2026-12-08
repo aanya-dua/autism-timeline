@@ -1,1 +1,1 @@
-export const YEARS = [1970, 1980, 2010]
+export const YEARS = [1972, 1982, 1994, 2006]

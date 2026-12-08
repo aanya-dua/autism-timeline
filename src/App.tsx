@@ -22,16 +22,19 @@ function App() {
         onNext={() => setPage('jobs')}
         onBack={() => setPage('home')}
         selectedYear={selectedYear}
+        setSelectedYear={setSelectedYear}
       />}
       {page === 'jobs' && <JobsPage
         onNext={() => setPage('stats')}
         onBack={() => setPage('services')}
         selectedYear={selectedYear}
+        setSelectedYear={setSelectedYear}
       />}
       {page === 'stats' && <StatsPage
         onNext={() => setPage('home')}
         onBack={() => setPage('jobs')}
         selectedYear={selectedYear}
+        setSelectedYear={setSelectedYear}
       />}
     </PageLayout>
   )
