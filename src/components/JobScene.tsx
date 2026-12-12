@@ -25,7 +25,7 @@ function JobScene({ background, result }: Props) {
     return (
         <div className="relative h-full w-full flex gap-4">
             {/* workplace image */}
-            <div className="relative h-full w-2/3 overflow-hidden rounded-lg">
+            <div className="relative h-full w-2/3 overflow-hidden rounded-2xl shadow-md">
                 <img
                     src={background}
                     alt=""
@@ -44,7 +44,11 @@ function JobScene({ background, result }: Props) {
 
             {/* speech bubble*/}
             {MESSAGES[result] && (
-                <div className="absolute top-4 right-4 max-w-xs bg-white border-2 border-black rounded-2xl p-4 shadow-lg">
+                <div className={`absolute top-4 right-4 max-w-xs rounded-2xl px-5 py-3 shadow-lg font-semibold ${
+                    result === 'hired'
+                        ? 'bg-green-50 border-2 border-green-400 text-green-700'
+                        : 'bg-red-50 border-2 border-red-300 text-red-600'
+                }`}>
                     {MESSAGES[result]}
                 </div>
             )}

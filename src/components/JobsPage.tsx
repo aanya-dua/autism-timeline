@@ -63,11 +63,11 @@ function JobsPage({ selectedYear, setSelectedYear, onNext, onBack }: Props) {
 
                 {/* right column: phone */}
                 {done ? (
-                    <div className="h-full aspect-[9/16] shrink-0 bg-gray-900 rounded-[2rem] p-3 shadow-xl">
-                        <div className="h-full bg-white rounded-[1.4rem] p-4 flex flex-col items-center justify-center gap-4 text-center">
-                            <h2 className="text-lg font-bold">Job Search Complete!</h2>
-                            <p className="text-4xl font-bold">{hiredCount} / {JOBS_PER_ROUND}</p>
-                            <p>job offers received</p>
+                    <div className="h-full w-60 shrink-0 bg-gray-900 rounded-[2rem] p-3 shadow-xl">
+                        <div className="h-full bg-white rounded-[1.4rem] p-4 flex flex-col items-center justify-center gap-6 text-center">
+                            <h2 className="text-lg font-bold text-gray-800">Job Search Complete!</h2>
+                            <p className="text-5xl font-bold text-orange-500">{hiredCount} / {JOBS_PER_ROUND}</p>
+                            <p className="text-gray-500">job offers received</p>
                         </div>
                     </div>
                 ) : (

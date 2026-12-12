@@ -20,14 +20,16 @@ function nearestYear(value: number) {
 
 function Timeline({ selectedYear, onSelect }: Props) {
     return (
-        <div className="mx-8 mt-10 mb-14">
-            <div className="relative h-2 bg-black/90 rounded-full">
+        <div className="mx-8 mt-8 mb-12">
+            <div className="relative h-1.5 bg-gray-300 rounded-full">
                 {/* dots */}
                 {YEARS.map((year) => (
                     <button
                         key={year}
                         style={{ left: `${position(year)}%` }}
-                        className="absolute top-1/2 -translate-x-1/2 -translate-y-1/2 w-4 h-4 rounded-full bg-orange-400"
+                        className={`absolute top-1/2 -translate-x-1/2 -translate-y-1/2 w-4 h-4 rounded-full transition-all duration-300 ${
+                            year === selectedYear ? 'bg-orange-500 scale-125' : 'bg-orange-400'
+                        }`}
                     />
                 ))}
 
@@ -36,17 +38,18 @@ function Timeline({ selectedYear, onSelect }: Props) {
                     <span
                         key={year}
                         style={{ left: `${position(year)}%` }}
-                        className={`absolute top-6 -translate-x-1/2 transition-all duration-300 ${year === selectedYear ? 'font-bold opacity-100' : 'opacity-50'
-                            }`}
+                        className={`absolute top-6 -translate-x-1/2 text-sm transition-all duration-300 ${
+                            year === selectedYear ? 'font-bold text-orange-600' : 'text-gray-400'
+                        }`}
                     >
                         {year}
                     </span>
                 ))}
 
-                {/* moving thumb, last so it draws on top */}
+                {/* moving thumb */}
                 <div
                     style={{ left: `${position(selectedYear)}%` }}
-                    className="absolute top-1/2 -translate-x-1/2 -translate-y-1/2 w-7 h-7 rounded-full bg-red-500 transition-[left] duration-500 ease-in-out pointer-events-none"
+                    className="absolute top-1/2 -translate-x-1/2 -translate-y-1/2 w-6 h-6 rounded-full bg-orange-500 ring-4 ring-orange-200 transition-[left] duration-500 ease-in-out pointer-events-none"
                 />
 
                 <input
